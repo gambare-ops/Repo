@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Ôn tập Hóa – Lý</title>
+<meta name="claude:search" content="Ứng dụng trắc nghiệm ôn tập Khoa học tự nhiên lớp 8 gồm 30 câu nhiều lựa chọn và 4 câu đúng sai về acid, muối, áp suất, khối lượng riêng. Câu hỏi và đáp án được trộn ngẫu nhiên, có chấm điểm tức thì. Giống bài quiz flashcard ôn thi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mu:#6b7280;--ac:#4f46e5;--ok:#16a34a;--okb:#dcfce7;--no:#dc2626;--nob:#fee2e2;--bd:#d9dce6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12141a;--card:#1c1f29;--tx:#eceef4;--mu:#9aa1b2;--ac:#818cf8;--okb:#12351f;--nob:#3b1517;--bd:#33384a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+#r{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:8px 0}h2{font-size:18px;line-height:1.4;margin:12px 0}
+.p{color:var(--mu);font-size:14px}
+button{font:inherit;color:var(--tx);background:var(--card);border:1.5px solid var(--bd);border-radius:12px;padding:12px 14px;cursor:pointer}
+.o,.m{display:block;width:100%;text-align:left;margin:8px 0}
+.m{background:var(--ac);color:#fff;border:0;text-align:center;font-weight:600}
+.ok{background:var(--okb)!important;border-color:var(--ok)!important}
+.no{background:var(--nob)!important;border-color:var(--no)!important}
+.st{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin:8px 0}
+.st p{margin:0 0 8px}.st button{margin-right:8px;padding:8px 18px}
+#nx{display:block;width:100%;margin-top:14px;background:var(--ac);color:#fff;border:0;font-weight:600}
+.big{font-size:44px;font-weight:700;color:var(--ac);text-align:center;margin:20px 0}
+.sel{border-color:var(--ac);background:rgba(79,70,229,.14)}.q{margin:18px 0 6px}.bar{position:sticky;bottom:0;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--bg);padding:10px 0;border-top:1px solid var(--bd)}.bar .m{width:auto;margin:0}</style></head><body><div id="r"></div>
+<script>
+const M=[
+["Dãy chất nào chỉ gồm các muối?",["MgCl₂; Na₂SO₄; KNO₃","Na₂CO₃; H₂SO₄; Ba(OH)₂","CaSO₄; HCl; MgCO₃","H₂O; Na₃PO₄; KOH"]],
+["Dung dịch acid làm giấy quỳ tím chuyển sang màu nào?",["Đỏ","Xanh","Tím đậm","Không màu"]],
+["Dung dịch có pH = 9 thuộc môi trường nào?",["Base","Acid","Trung tính","Không xác định"]],
+["Oxide nào tác dụng với nước tạo thành base tương ứng?",["CaO","SO₃","CO₂","P₂O₅"]],
+["Muối K₂SO₄ có tên gọi là:",["Potassium sulfate","Potassium sulfide","Potassium sulfite","Potassium chloride"]],
+["Trong một phản ứng bất kì thì đại lượng nào sau đây không thay đổi?",["Số nguyên tử của mỗi nguyên tố","Số phân tử","Tổng thể tích hỗn hợp phản ứng","Số chất (số chất phản ứng bằng số chất sản phẩm)"]],
+["Muối nào sau đây không tan trong nước?",["AgCl","NaCl","KNO₃","NH₄Cl"]],
+["Muối nào sau đây tan trong nước?",["NaNO₃","BaSO₄","PbSO₄","AgCl"]],
+["Cho kim loại Zn tác dụng với dung dịch CuSO₄. Sản phẩm tạo thành là:",["ZnSO₄ và Cu","ZnO và Cu","ZnCl₂ và Cu","ZnSO₄ và H₂"]],
+["Điều kiện để phản ứng giữa dung dịch muối và dung dịch acid xảy ra là:",["Sản phẩm có ít nhất một chất khí, chất ít tan hoặc không tan","Phải tạo thành kim loại mới","Phải tạo thành oxygen","Tất cả sản phẩm đều phải tan"]],
+["Phản ứng nào sau đây có thể xảy ra?",["BaCl₂ + Na₂SO₄","NaCl + KNO₃","KCl + NaNO₃","Na₂SO₄ + KNO₃"]],
+["Có ba dung dịch mất nhãn: HCl, Na₂SO₄ và NaOH. Dùng thuốc thử nào sau đây nhận biết dung dịch Na₂SO₄?",["Quỳ tím","Dung dịch HCl","Dung dịch NaOH","Nước cất"]],
+["Cho 10,6 g Na₂CO₃ tác dụng hoàn toàn với dung dịch HCl dư. Khối lượng CO₂ thu được là:",["4,4 g","2,2 g","5,3 g","8,8 g"]],
+["Hòa tan hoàn toàn 8,0 g NaOH để thu được 400 mL dung dịch. Nồng độ mol là:",["0,50 M","0,25 M","1,0 M","2,0 M"]],
+["Phân lân nung chảy có thành phần chính là:",["Ca₃(PO₄)₂","KCl","(NH₂)₂CO","NH₄NO₃"]],
+["Phân NPK chứa ba thành phần dinh dưỡng chính cung cấp cho cây trồng là các nguyên tố:",["nitrogen, phosphorus, potassium","nitrogen, carbon, potassium","nitrogen, carbon, phosphorus","carbon, potassium, phosphorus"]],
+["Đơn vị thường dùng của khối lượng riêng trong hệ SI là:",["kg/m³","kg","m³","N/m²"]],
+["Một vật có khối lượng 2 kg, thể tích 0,001 m³. Khối lượng riêng của vật là:",["2 000 kg/m³","200 kg/m³","20 000 kg/m³","0,002 kg/m³"]],
+["Một khối gỗ hình hộp chữ nhật có kích thước 20 cm × 10 cm × 5 cm. Thể tích khối gỗ là:",["1 000 cm³","100 cm³","500 cm³","2 000 cm³"]],
+["Áp lực là:",["Lực ép có phương vuông góc với mặt bị ép","Lực kéo song song với mặt bị ép","Lực kéo vuông góc với mặt bị kéo","Lực tác dụng của vật lên giá treo"]],
+["Muốn tăng áp suất lên mặt bị ép thì cần:",["Giảm diện tích bị ép","Tăng diện tích bị ép","Giữ nguyên diện tích bị ép","Tăng diện tích bị ép và giảm áp lực"]],
+["Một lực 200 N tác dụng vuông góc lên diện tích 0,5 m². Áp suất gây ra là:",["400 Pa","100 Pa","200 Pa","1 000 Pa"]],
+["Công thức tính áp suất là:",["p = F/S","p = F.S","p = S/F","p = m/V"]],
+["Trường hợp nào sau đây do áp suất khí quyển gây ra?",["Dùng ống hút để hút sữa từ trong hộp giấy dâng lên miệng","Khi bị xì hơi, quả bóng bay xẹp lại","Ấn tay vào quả bóng bay, quả bóng bị lõm xuống","Khi được bơm, lốp xe đạp phồng lên"]],
+["Áp suất khí quyển tác dụng lên vật theo hướng nào?",["Theo mọi phương","Chỉ từ trên xuống","Chỉ từ dưới lên","Chỉ theo phương ngang"]],
+["Trong cùng một chất lỏng đứng yên, áp suất chất lỏng tại một điểm phụ thuộc vào yếu tố nào?",["Độ sâu của điểm đó trong chất lỏng","Hình dạng bình chứa","Màu sắc chất lỏng","Diện tích mặt thoáng"]],
+["Vì sao tai người có thể bị ù hoặc đau khi lặn xuống nước sâu?",["Vì áp suất chất lỏng tăng theo độ sâu","Vì nhiệt độ nước luôn tăng","Vì lực đẩy Archimedes bằng 0","Vì khối lượng riêng của nước giảm"]],
+["Lực đẩy Archimedes có phương và chiều như thế nào?",["Phương thẳng đứng, chiều từ dưới lên","Phương thẳng đứng, chiều từ trên xuống","Phương nằm ngang","Phương bất kì, chiều từ trên xuống"]],
+["Một vật nhúng chìm hoàn toàn trong nước, thể tích phần nước bị chiếm chỗ là 0,002 m³. Lấy trọng lượng riêng của nước là 10 000 N/m³. Lực đẩy Archimedes là:",["20 N","5 N","10 N","200 N"]],
+["Một quả cầu treo vào lực kế ở ngoài không khí lực kế chỉ 2,7 N. Nhúng chìm hoàn toàn quả cầu vào nước thì lực kế chỉ 1,4 N. Lực đẩy Archimedes có độ lớn là:",["1,3 N","2,7 N","1,4 N","0,5 N"]]
+];
+const T=[
+["Cho các chất: NaCl, HCl, NaOH, CaO, CO₂, H₂SO₄, Ca(OH)₂, K₂SO₄, CuO, CaCO₃, KNO₃. Xác định đúng hay sai:",[["Trong các chất trên có 4 chất thuộc loại muối.",1],["H₂SO₄ có tên gọi là sulfuric acid và thuộc loại acid.",1],["Dung dịch NaOH không làm đổi màu giấy quỳ tím.",0],["CuO có tên gọi là copper(I) oxide.",0]]],
+["Phân bón hóa học (phân đạm, phân lân, phân kali). Xác định đúng hay sai:",[["Phân lân dùng bón lót để phát triển bộ rễ; bón thúc trong quá trình cây ra hoa, đậu nhiều quả, quả to, kích thích quá trình quả chín.",1],["Phân urea (NH₂)₂CO là một loại phân bón hữu cơ vì nó chứa carbon trong công thức.",0],["Phân kali có tác dụng giúp cây tăng khả năng hấp thụ nước và chất dinh dưỡng của rễ cây, giúp cây cứng cáp, chịu lạnh tốt.",1],["Phân bón NPK có thể thay thế hoàn toàn nhu cầu dinh dưỡng của cây, không cần bổ sung thêm phân hữu cơ.",0]]],
+["Xác định đúng hay sai khi nói về áp suất khí quyển:",[["Độ lớn áp suất khí quyển luôn bằng nhau ở mọi nơi.",0],["Càng lên cao áp suất khí quyển càng giảm.",1],["Càng lên cao áp suất khí quyển càng tăng.",0],["Áp suất khí quyển tác dụng theo mọi phương.",1]]],
+["Xác định đúng hay sai khi nói về khối lượng riêng:",[["Khối lượng riêng của một chất là khối lượng của một đơn vị thể tích chất đó.",1],["Hai khối kim loại có cùng thể tích thì có khối lượng riêng bằng nhau.",0],["Hai vật được làm từ cùng một chất thì có khối lượng riêng như nhau nếu ở cùng điều kiện.",1]]]
+];
+const R=document.getElementById('r');
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let items,tot,done;
+function menu(){R.innerHTML=`<h1>Ôn tập Hóa – Lý</h1><p class=p>Câu hỏi và đáp án được trộn ngẫu nhiên mỗi lần làm. Chọn hết rồi bấm Kiểm tra.</p>
+<button class=m onclick="go('all')">Làm tất cả (30 câu + 4 câu đúng/sai)</button>
+<button class=m onclick="go('mc')">Chỉ 30 câu trắc nghiệm</button>
+<button class=m onclick="go('tf')">Chỉ phần đúng – sai</button>`}
+function go(m){
+ const a=M.map(([q,o])=>({q,o:sh(o.map((t,k)=>[t,k==0]))}));
+ const b=T.map(([q,s])=>({q,s:sh(s.map(x=>[...x])),tf:1}));
+ items=m=='mc'?sh(a):m=='tf'?sh(b):[...sh(a),...sh(b)];
+ tot=items.reduce((n,x)=>n+(x.tf?x.s.length:1),0);done=0;render()}
+function render(){
+ let h='<div id=res></div>';
+ items.forEach((it,n)=>{
+  h+=`<div class=q><h2>Câu ${n+1}. ${it.tf?'(Đúng/Sai) ':''}${it.q}</h2>`;
+  h+=it.tf?it.s.map((s,k)=>`<div class=st><p>${s[0]}</p><button id=t${n}_${k}_1 onclick="pick(${n},${k},1)">Đúng</button><button id=t${n}_${k}_0 onclick="pick(${n},${k},0)">Sai</button></div>`).join(''):it.o.map((o,k)=>`<button class=o id=o${n}_${k} onclick="pick(${n},${k})">${o[0]}</button>`).join('');
+  h+='</div>'});
+ R.innerHTML=h+'<div class=bar><span id=cnt class=p></span><button id=ck class=m onclick="check()">Kiểm tra</button></div>';upd();scrollTo(0,0)}
+function upd(){let n=0;items.forEach(it=>{if(it.tf)it.s.forEach(s=>{if(s.a!==undefined)n++});else if(it.a!==undefined)n++});cnt.textContent=`Đã chọn ${n}/${tot}`}
+function pick(n,k,v){if(done)return;const it=items[n];
+ if(it.tf){it.s[k].a=v;[0,1].forEach(x=>document.getElementById(`t${n}_${k}_${x}`).classList.toggle('sel',x==v))}
+ else{it.a=k;it.o.forEach((_,j)=>document.getElementById(`o${n}_${j}`).classList.toggle('sel',j==k))}
+ upd()}
+function mark(id,c){const b=document.getElementById(id);b.classList.remove('sel');b.classList.add(c)}
+function check(){done=1;let sc=0;
+ items.forEach((it,n)=>{
+  if(it.tf)it.s.forEach((s,k)=>{mark(`t${n}_${k}_${s[1]}`,'ok');if(s.a===s[1])sc++;else if(s.a!==undefined)mark(`t${n}_${k}_${s.a}`,'no')});
+  else it.o.forEach((o,j)=>{if(o[1]){mark(`o${n}_${j}`,'ok');if(it.a==j)sc++}else if(it.a==j)mark(`o${n}_${j}`,'no')})});
+ res.innerHTML=`<h1>Kết quả</h1><div class=big>${sc}/${tot}</div><p class=p style="text-align:center">${Math.round(sc/tot*100)}% đúng · xanh là đáp án đúng, đỏ là bạn chọn sai, câu bỏ trống tính là sai</p>`;
+ ck.textContent='Làm lại (trộn mới)';ck.onclick=menu;scrollTo(0,0)}
+menu();
+</script></body></html>
